@@ -1,2 +1,2 @@
-[concept]
+[[concept]]
 définition
